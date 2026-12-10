@@ -34,6 +34,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import static net.minecraft.data.AtlasIds.ITEMS;
 
+//Hello!
 // The value here should match an entry in the META-INF/neoforge.mods.toml file. Dont Change
 @Mod(WeaponsPlus.MOD_ID)
 public class WeaponsPlus {
