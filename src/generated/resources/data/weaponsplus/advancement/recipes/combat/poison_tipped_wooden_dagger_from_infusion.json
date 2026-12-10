@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "weaponsplus:poison_tipped_wooden_dagger_from_infusion"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wooden_dagger": {
+      "conditions": {
+        "items": [
+          {
+            "items": "weaponsplus:wooden_dagger"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wooden_dagger"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "weaponsplus:poison_tipped_wooden_dagger_from_infusion"
+    ]
+  }
+}
