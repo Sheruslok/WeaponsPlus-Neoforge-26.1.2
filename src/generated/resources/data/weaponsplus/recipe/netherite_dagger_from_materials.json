@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smithing_transform",
-  "addition": "#minecraft:netherite_tool_materials",
-  "base": "weaponsplus:diamond_dagger",
-  "result": {
-    "id": "weaponsplus:netherite_dagger"
-  },
-  "template": "minecraft:netherite_upgrade_smithing_template"
-}

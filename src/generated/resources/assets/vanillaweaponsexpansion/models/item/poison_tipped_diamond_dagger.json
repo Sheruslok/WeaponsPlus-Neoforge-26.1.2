@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "vanillaweaponsexpansion:item/poison_tipped_diamond_dagger"
+  }
+}
