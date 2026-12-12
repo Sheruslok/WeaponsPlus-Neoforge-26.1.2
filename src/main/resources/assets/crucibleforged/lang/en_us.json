@@ -1,0 +1,36 @@
+{
+  "item.crucibleforged.wooden_dagger": "Wooden Dagger",
+  "item.crucibleforged.stone_dagger": "Stone Dagger",
+  "item.crucibleforged.copper_dagger": "Copper Dagger",
+  "item.crucibleforged.golden_dagger": "Golden Dagger",
+  "item.crucibleforged.iron_dagger": "Iron Dagger",
+  "item.crucibleforged.diamond_dagger": "Diamond Dagger",
+  "item.crucibleforged.netherite_dagger": "Netherite Dagger",
+
+  "item.crucibleforged.poison_tipped_wooden_dagger": "Poison Tipped Wooden Dagger",
+  "item.crucibleforged.poison_tipped_stone_dagger": "Poison Tipped Stone Dagger",
+  "item.crucibleforged.poison_tipped_copper_dagger": "Poison Tipped Copper Dagger",
+  "item.crucibleforged.poison_tipped_golden_dagger": "Poison Tipped Golden Dagger",
+  "item.crucibleforged.poison_tipped_iron_dagger": "Poison Tipped Iron Dagger",
+  "item.crucibleforged.poison_tipped_diamond_dagger": "Poison Tipped Diamond Dagger",
+  "item.crucibleforged.poison_tipped_netherite_dagger": "Poison Tipped Netherite Dagger",
+
+  "item.crucibleforged.wooden_bat": "Wooden Bat",
+  "item.crucibleforged.stone_bat": "Stone Bat",
+  "item.crucibleforged.copper_bat": "Copper Bat",
+  "item.crucibleforged.golden_bat": "Golden Bat",
+  "item.crucibleforged.iron_bat": "Iron Bat",
+  "item.crucibleforged.diamond_bat": "Diamond Bat",
+  "item.crucibleforged.netherite_bat": "Netherite Bat",
+
+  "tooltip.crucibleforged.low_tier_dagger": "Inflicts §2Poison§r for 2.5 Seconds",
+  "tooltip.crucibleforged.med_tier_dagger": "Inflicts §2Poison§r for 5 Seconds",
+  "tooltip.crucibleforged.high_tier_dagger": "Inflicts §2Poison§r for 10 Seconds",
+  "tooltip.crucibleforged.low_tier_bat": "Knocks back target on §cCritical Hits§r",
+  "tooltip.crucibleforged.med_tier_bat": "Substantially knocks back target on §cCritical Hits§r",
+  "tooltip.crucibleforged.high_tier_bat": "Massively knocks back target on §cCritical Hits§r",
+
+  "sound.crucibleforged.bat_hit": "Bat Hit",
+
+  "creativetab.crucibleforged.crucible_forged": "Crucible Forged"
+}

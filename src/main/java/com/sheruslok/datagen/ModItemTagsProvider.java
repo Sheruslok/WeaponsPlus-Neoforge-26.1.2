@@ -1,10 +1,11 @@
 package com.sheruslok.datagen;
 
-import com.sheruslok.vanillaweaponsexpansion.VanillaWeaponsExpansion;
-import com.sheruslok.vanillaweaponsexpansion.item.ModItems;
-import com.sheruslok.vanillaweaponsexpansion.tags.ModTags;
+import com.sheruslok.crucibleforged.CrucibleForged;
+import com.sheruslok.crucibleforged.item.ModItems;
+import com.sheruslok.crucibleforged.tags.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
+import net.minecraft.tags.ItemTags;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 
 import java.util.concurrent.CompletableFuture;
@@ -12,7 +13,7 @@ import java.util.concurrent.CompletableFuture;
 public class ModItemTagsProvider extends ItemTagsProvider {
 
     public ModItemTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, lookupProvider, VanillaWeaponsExpansion.MOD_ID);
+        super(output, lookupProvider, CrucibleForged.MOD_ID);
     }
 
     @Override
@@ -55,5 +56,27 @@ public class ModItemTagsProvider extends ItemTagsProvider {
                 .add(ModItems.DIAMOND_BAT.get())
                 .add(ModItems.NETHERITE_BAT.get());
 
+        tag(ItemTags.SWORDS)
+                .add(ModItems.WOODEN_DAGGER.get())
+                .add(ModItems.STONE_DAGGER.get())
+                .add(ModItems.COPPER_DAGGER.get())
+                .add(ModItems.GOLDEN_DAGGER.get())
+                .add(ModItems.IRON_DAGGER.get())
+                .add(ModItems.DIAMOND_DAGGER.get())
+                .add(ModItems.NETHERITE_DAGGER.get())
+                .add(ModItems.POISON_TIPPED_WOODEN_DAGGER.get())
+                .add(ModItems.POISON_TIPPED_STONE_DAGGER.get())
+                .add(ModItems.POISON_TIPPED_COPPER_DAGGER.get())
+                .add(ModItems.POISON_TIPPED_GOLDEN_DAGGER.get())
+                .add(ModItems.POISON_TIPPED_IRON_DAGGER.get())
+                .add(ModItems.POISON_TIPPED_DIAMOND_DAGGER.get())
+                .add(ModItems.POISON_TIPPED_NETHERITE_DAGGER.get())
+                .add(ModItems.WOODEN_BAT.get())
+                .add(ModItems.STONE_BAT.get())
+                .add(ModItems.COPPER_BAT.get())
+                .add(ModItems.GOLDEN_BAT.get())
+                .add(ModItems.IRON_BAT.get())
+                .add(ModItems.DIAMOND_BAT.get())
+                .add(ModItems.NETHERITE_BAT.get());
     }
 }

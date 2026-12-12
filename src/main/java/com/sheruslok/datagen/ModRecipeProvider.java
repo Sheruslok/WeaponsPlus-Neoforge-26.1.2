@@ -1,6 +1,6 @@
 package com.sheruslok.datagen;
 
-import com.sheruslok.vanillaweaponsexpansion.item.ModItems;
+import com.sheruslok.crucibleforged.item.ModItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.data.PackOutput;
@@ -33,7 +33,7 @@ public class ModRecipeProvider extends RecipeProvider {
 
         @Override
         public String getName() {
-            return "Vanilla Weapons Expansion Recipes";
+            return "Crucible Forged Recipes";
         }
     }
 
@@ -52,7 +52,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('S', Items.STICK)
                 .unlockedBy("has_planks", has(ItemTags.PLANKS))
                 .group("daggers")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(ModItems.WOODEN_DAGGER.get()) + "_from_materials");
+                .save(output, "crucible_forged:" + getItemName(ModItems.WOODEN_DAGGER.get()) + "_from_materials");
 
         shaped(RecipeCategory.COMBAT, ModItems.STONE_DAGGER.get())
                 .pattern("#")
@@ -61,11 +61,11 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('S', Items.STICK)
                 .unlockedBy("has_cobblestone", has(ItemTags.STONE_TOOL_MATERIALS))
                 .group("daggers")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(ModItems.STONE_DAGGER.get()) + "_from_materials");
+                .save(output, "crucible_forged:" + getItemName(ModItems.STONE_DAGGER.get()) + "_from_materials");
 
         SmithingTransformRecipeBuilder.smithing(Ingredient.of(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE), Ingredient.of(ModItems.DIAMOND_DAGGER.get()), this.tag(ItemTags.NETHERITE_TOOL_MATERIALS), RecipeCategory.COMBAT, ModItems.NETHERITE_DAGGER.get())
                 .unlocks("has_netherite_ingot", has(Items.NETHERITE_INGOT))
-                .save(output, "vanillaweaponsexpansion:" + getItemName(ModItems.NETHERITE_DAGGER.get()) + "_from_materials");
+                .save(output, "crucible_forged:" + getItemName(ModItems.NETHERITE_DAGGER.get()) + "_from_materials");
 
         // Poisoned Daggers, application and removal
         buildPoisonedDagger(ModItems.POISON_TIPPED_WOODEN_DAGGER.get(), ModItems.WOODEN_DAGGER.get());
@@ -90,7 +90,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('L', Items.LEATHER)
                 .unlockedBy("has_planks", has(ItemTags.PLANKS))
                 .group("bats")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(ModItems.WOODEN_BAT.get()) + "_from_materials");
+                .save(output, "crucibleforged:" + getItemName(ModItems.WOODEN_BAT.get()) + "_from_materials");
 
         shaped(RecipeCategory.COMBAT, ModItems.STONE_BAT.get())
                 .pattern("#")
@@ -100,11 +100,11 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('L', Items.LEATHER)
                 .unlockedBy("has_cobblestone", has(ItemTags.STONE_TOOL_MATERIALS))
                 .group("bats")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(ModItems.STONE_BAT.get()) + "_from_materials");
+                .save(output, "crucibleforged:" + getItemName(ModItems.STONE_BAT.get()) + "_from_materials");
 
         SmithingTransformRecipeBuilder.smithing(Ingredient.of(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE), Ingredient.of(ModItems.DIAMOND_BAT.get()), this.tag(ItemTags.NETHERITE_TOOL_MATERIALS), RecipeCategory.COMBAT, ModItems.NETHERITE_BAT.get())
                 .unlocks("has_netherite_ingot", has(Items.NETHERITE_INGOT))
-                .save(output, "vanillaweaponsexpansion:" + getItemName(ModItems.NETHERITE_BAT.get()) + "_from_materials");
+                .save(output, "crucibleforged:" + getItemName(ModItems.NETHERITE_BAT.get()) + "_from_materials");
     }
 
     private void buildBat(Item bat, Item batMaterial) {
@@ -116,7 +116,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('L', Items.LEATHER)
                 .unlockedBy(getHasName(batMaterial), has(batMaterial))
                 .group("bats")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(bat) + "_from_materials");
+                .save(output, "crucibleforged:" + getItemName(bat) + "_from_materials");
     }
 
     private void buildPoisonedDagger(Item poisonedDagger, Item baseDagger) {
@@ -127,7 +127,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .requires(Items.POISONOUS_POTATO)
                 .unlockedBy(getHasName(baseDagger), has(baseDagger))
                 .group("daggers")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(poisonedDagger) + "_from_infusion");
+                .save(output, "crucibleforged:" + getItemName(poisonedDagger) + "_from_infusion");
 
         // Cleaning Dagger
         shapeless(RecipeCategory.COMBAT, baseDagger)
@@ -135,7 +135,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .requires(Items.PAPER)
                 .unlockedBy(getHasName(poisonedDagger), has(poisonedDagger))
                 .group("daggers")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(baseDagger) + "_from_cleaning");
+                .save(output, "crucibleforged:" + getItemName(baseDagger) + "_from_cleaning");
     }
 
     private void buildDaggerItem(Item modItem, Item materialItem) {
@@ -146,6 +146,6 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('S', Items.STICK)
                 .unlockedBy(getHasName(materialItem), has(materialItem))
                 .group("daggers")
-                .save(output, "vanillaweaponsexpansion:" + getItemName(modItem) + "_from_materials");
+                .save(output, "crucibleforged:" + getItemName(modItem) + "_from_materials");
     }
 }

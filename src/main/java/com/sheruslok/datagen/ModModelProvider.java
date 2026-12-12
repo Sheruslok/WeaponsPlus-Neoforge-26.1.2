@@ -1,7 +1,7 @@
 package com.sheruslok.datagen;
 
-import com.sheruslok.vanillaweaponsexpansion.VanillaWeaponsExpansion;
-import com.sheruslok.vanillaweaponsexpansion.item.ModItems;
+import com.sheruslok.crucibleforged.CrucibleForged;
+import com.sheruslok.crucibleforged.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
@@ -10,7 +10,7 @@ import net.minecraft.data.PackOutput;
 
 public class ModModelProvider extends ModelProvider {
     public ModModelProvider(PackOutput output) {
-        super(output, VanillaWeaponsExpansion.MOD_ID);
+        super(output, CrucibleForged.MOD_ID);
     }
 
     @Override

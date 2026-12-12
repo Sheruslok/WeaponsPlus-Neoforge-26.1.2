@@ -1,8 +1,8 @@
 package com.sheruslok.event;
 
-import com.sheruslok.vanillaweaponsexpansion.VanillaWeaponsExpansion;
-import com.sheruslok.vanillaweaponsexpansion.sound.ModSounds;
-import com.sheruslok.vanillaweaponsexpansion.tags.ModTags;
+import com.sheruslok.crucibleforged.CrucibleForged;
+import com.sheruslok.crucibleforged.sound.ModSounds;
+import com.sheruslok.crucibleforged.tags.ModTags;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundSource;
@@ -14,7 +14,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.player.CriticalHitEvent;
 
-@EventBusSubscriber(modid = VanillaWeaponsExpansion.MOD_ID)
+@EventBusSubscriber(modid = CrucibleForged.MOD_ID)
 public class ModBatEvents {
     @SubscribeEvent
     public static void onBatCriticalHit (CriticalHitEvent event) {
