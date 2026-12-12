@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "daggers",
+  "ingredients": [
+    {
+      "neoforge:ingredient_type": "neoforge:components",
+      "components": {
+        "minecraft:damage": 0
+      },
+      "items": "crucibleforged:poison_tipped_wooden_dagger"
+    },
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "crucibleforged:wooden_dagger"
+  }
+}

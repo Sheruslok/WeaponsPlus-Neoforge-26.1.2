@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "bats",
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "L": "minecraft:leather"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "L"
+  ],
+  "result": {
+    "id": "crucibleforged:iron_bat"
+  }
+}

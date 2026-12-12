@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_poison_tipped_golden_dagger": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crucibleforged:poison_tipped_golden_dagger"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crucibleforged:golden_dagger_from_cleaning"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_poison_tipped_golden_dagger"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crucibleforged:golden_dagger_from_cleaning"
+    ]
+  }
+}

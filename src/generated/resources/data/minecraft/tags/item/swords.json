@@ -1,0 +1,25 @@
+{
+  "values": [
+    "crucibleforged:wooden_dagger",
+    "crucibleforged:stone_dagger",
+    "crucibleforged:copper_dagger",
+    "crucibleforged:golden_dagger",
+    "crucibleforged:iron_dagger",
+    "crucibleforged:diamond_dagger",
+    "crucibleforged:netherite_dagger",
+    "crucibleforged:poison_tipped_wooden_dagger",
+    "crucibleforged:poison_tipped_stone_dagger",
+    "crucibleforged:poison_tipped_copper_dagger",
+    "crucibleforged:poison_tipped_golden_dagger",
+    "crucibleforged:poison_tipped_iron_dagger",
+    "crucibleforged:poison_tipped_diamond_dagger",
+    "crucibleforged:poison_tipped_netherite_dagger",
+    "crucibleforged:wooden_bat",
+    "crucibleforged:stone_bat",
+    "crucibleforged:copper_bat",
+    "crucibleforged:golden_bat",
+    "crucibleforged:iron_bat",
+    "crucibleforged:diamond_bat",
+    "crucibleforged:netherite_bat"
+  ]
+}

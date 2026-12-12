@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "crucibleforged:diamond_bat",
+  "result": {
+    "id": "crucibleforged:netherite_bat"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

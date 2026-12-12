@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_poison_tipped_wooden_dagger": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crucibleforged:poison_tipped_wooden_dagger"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crucibleforged:wooden_dagger_from_cleaning"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_poison_tipped_wooden_dagger"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crucibleforged:wooden_dagger_from_cleaning"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bat_hit": {
+    "sounds": [
+      "crucibleforged:bat_hit"
+    ],
+    "subtitle": "sound.crucibleforged.bat_hit"
+  }
+}
